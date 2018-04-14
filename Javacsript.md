@@ -16,10 +16,10 @@ Basado en la función [setInterval](https://www.w3schools.com/jsref/met_win_seti
     	
     	//Contador de ciclos, identificado en una variable para poder detenerlo
     	var counter = setInterval(restarUno,1000);
-    	//Función que va restando y se para al legar a 0
+    	//Función que va restando y se para al llegar a 0
     	function restarUno() {
     		if(n>0){
-    			n--;
+    			n--; //Esto equivale a n = n - 1;
     			contadorDOM.innerHTML = n;
     		}
     		else{
