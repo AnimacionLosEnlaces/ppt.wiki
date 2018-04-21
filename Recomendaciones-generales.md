@@ -8,8 +8,11 @@ IMPORTANTE: Recuerda que en una librería .js no puede ejecutarse código PHP, p
 Ejemplo:
 
 `<script>`
+
   `var duracion = <?php echo (isset($_GET['duracion'])) ? $_GET['duracion'] : 0 ?>;`
+
 `</script>`
+
 `<script src="js/game.js"></script>`
 
 
