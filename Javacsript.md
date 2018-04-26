@@ -32,3 +32,11 @@ Basado en la función [setInterval](https://www.w3schools.com/jsref/met_win_seti
     
     </script>
 
+# Pausar el juego
+
+En Javascript podemos lanzar una acción al transcurrir un tiempo determinado en milisegundos mediante la función
+
+	setTimeout(function() {
+		//Ejecutamos una acción al pasar un segundo y medio
+		
+	},1500);
