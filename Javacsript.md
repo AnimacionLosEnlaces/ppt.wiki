@@ -40,3 +40,15 @@ En Javascript podemos lanzar una acción al transcurrir un tiempo determinado en
 		//Ejecutamos una acción al pasar un segundo y medio
 		
 	},1500);
+
+# Función que elige un número entero al azar entre varios números
+
+Al llamara a esta función nos devuelve un número al azar.
+
+	function getRandomInt(min, max) {
+		return Math.floor(Math.random() * (max - min + 1)) + min;
+	}
+
+	//Ejemplo de uso para obtener un número entre 0 y 2
+	var randNumber = getRandomInt(0,2);
+
